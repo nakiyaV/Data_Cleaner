@@ -1,0 +1,10 @@
+,missing_count,missing_percent,dtype,unique_values
+patient_id,0,0.0,object,1000
+age,0,0.0,int64,67
+gender,0,0.0,object,2
+region,0,0.0,object,4
+bmi,0,0.0,float64,212
+blood_pressure,0,0.0,float64,459
+cholesterol,0,0.0,float64,620
+glucose,0,0.0,float64,491
+disease_risk,0,0.0,int64,2
