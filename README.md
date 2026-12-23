@@ -1,4 +1,4 @@
-# Data Cleaner — Complete Project
+# Data Cleaner — Project
 
 ## Folder structure
 ```text
